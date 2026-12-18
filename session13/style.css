@@ -1,0 +1,41 @@
+body {
+    background-color: #000000;
+    color: #ff3333;
+    font-family: "Share Tech Mono", monospace;
+    padding: 20px;
+}
+
+h1 {
+    font-family: "Orbitron", sans-serif;
+    color: #00aaff;
+}
+
+h2 {
+    font-family: "Orbitron", sans-serif;
+    color: #0088ff;
+    font-size: 18px;
+}
+
+button {
+    background-color: #111111;
+    color: #1be03c;
+    border: 1px solid #1be03c;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#extra {
+    display: none;
+}
+
+.section h2 {
+    cursor: pointer;
+}
+
+.section h2:hover {
+    color: #00aaff;
+}
+
+.content {
+    display: none;
+}
