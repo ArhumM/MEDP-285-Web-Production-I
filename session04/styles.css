@@ -1,0 +1,84 @@
+
+/* General */
+
+body {
+    background-color: #181818;
+    color: #cccccc;
+    font-family: "Exo", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Headings */
+
+h1 {
+    font-family: "Kumar One Outline", system-ui;
+    color: #e5e0d8;
+    font-size: 36px;
+}
+
+h2 {
+    color: #c58b4b;
+    font-size: 22px;
+}
+
+h3 {
+    color: #e5e0d8;
+    font-size: 24px;
+}
+
+h4 {
+    color: #a58d70;
+    font-size: 12px;
+}
+
+/* Navigation links */
+
+nav a {
+    color: #c58b4b;
+    margin-right: 20px;
+}
+
+/* Main links */
+
+main a {
+    color: #d6a45d;
+}
+
+/* Lists */
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #303030;
+    color: #d6a45d;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    border: 1px solid #555555;
+    padding: 10px;
+}
+
+td img {
+    width: 150px;
+    height: auto;
+}
+
+/* Footer */
+
+footer {
+    color: #888888;
+    font-size: 12px;
+    text-align: center;
+}
