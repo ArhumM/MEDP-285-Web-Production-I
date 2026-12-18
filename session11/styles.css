@@ -1,0 +1,146 @@
+
+body {
+    background-color: #28201c;
+    color: #f5e6ce;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #a94f32;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px;
+}
+
+/* Ingredient panel */
+
+#ingredients {
+    background-color: #49372d;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+}
+
+.ingredient {
+    background-color: #e4a653;
+    color: #28201c;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 6px;
+    cursor: grab;
+    font-weight: bold;
+}
+
+.ingredient:hover {
+    background-color: #f5c77e;
+}
+
+/* Burger workstation */
+
+#workstation {
+    background-color: #49372d;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    min-height: 400px;
+}
+
+#burger {
+    background-color: #d6b98c;
+    min-height: 250px;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3px;
+}
+
+#burger p {
+    color: #49372d;
+}
+
+/* Burger ingredients after dropping */
+
+.burger-part {
+    width: 80%;
+    padding: 12px;
+    border-radius: 8px;
+    color: #28201c;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Ingredient colors */
+
+.burger-part[data-name="Bottom Bun"],
+.burger-part[data-name="Top Bun"] {
+    background-color: #d99a43;
+}
+
+.burger-part[data-name="Patty"] {
+    background-color: #75432b;
+    color: white;
+}
+
+.burger-part[data-name="Cheese"] {
+    background-color: #f3d34a;
+}
+
+.burger-part[data-name="Lettuce"] {
+    background-color: #75a94b;
+}
+
+.burger-part[data-name="Tomato"] {
+    background-color: #d94c37;
+    color: white;
+}
+
+.burger-part[data-name="Onion"] {
+    background-color: #d6a1c8;
+}
+
+.burger-part[data-name="Pickles"] {
+    background-color: #7d9c3c;
+}
+
+/* Buttons */
+
+button {
+    background-color: #a94f32;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 15px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #cc704e;
+}
+
+#scoreboard {
+    background-color: #49372d;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+}
+
+#result {
+    font-weight: bold;
+}
